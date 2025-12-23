@@ -1,0 +1,6 @@
+Copy your images into this folder.
+Recommended names:
+  WeddingInvite (1).jpg  (hero)
+  WeddingInvite (2).jpg
+  WeddingInvite (3).jpg
+  WeddingInvite (4).jpg
